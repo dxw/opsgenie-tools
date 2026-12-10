@@ -9,5 +9,5 @@ gem "dotenv", "~> 3.0"
 group :test do
   gem "minitest", "~> 5.25"
   gem "rake", "~> 13.2"
-  gem "webmock", "~> 3.24"
+  gem "webmock", "~> 4.0"
 end
